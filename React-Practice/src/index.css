@@ -1,9 +1,12 @@
-.student{
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 2em;
+.welcome-msg,.login-prompt{
+  font-size: 2.5em;
+  background-color: rgb(12, 201, 12);
+  color: white;
   padding: 10px;
-  border: 1px solid black;
-}
-.student p{
+  border-radius: 5px;
   margin: 0;
+}
+
+.login-prompt{
+  background-color: rgb(192, 4, 4);
 }
