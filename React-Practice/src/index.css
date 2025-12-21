@@ -1,12 +1,23 @@
-.welcome-msg,.login-prompt{
+.list-category{
   font-size: 2.5em;
-  background-color: rgb(12, 201, 12);
-  color: white;
-  padding: 10px;
+  font-weight: bold;
+  color: rgb(12, 12, 12);
+  margin: 10px;
+  text-align: center;
+  border: 3px solid;
   border-radius: 5px;
-  margin: 0;
+  background-color: rgba(0, 60, 255, 0.603);
 }
 
-.login-prompt{
-  background-color: rgb(192, 4, 4);
+.list-items li{
+  font-size: 2em;
+  list-style-type: none;
+  color: rgb(12, 12, 12);
+  text-align: center;
+  margin :0;
+}
+
+.list-items li:hover{
+  color: rgb(95, 95, 95);
+  cursor: pointer;
 }
