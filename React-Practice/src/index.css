@@ -1,27 +1,9 @@
-.card{
-  border: 1px solid hsl(0, 0%, 80%);
-  border-radius: 10px;
-  box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.1);
-  margin: 10px;
-  text-align: center;
-  max-width: 250px;
-  display: inline-block;
+.student{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 2em;
+  padding: 10px;
+  border: 1px solid black;
 }
-
-.card .cardImg{
-  max-width: 50%;
-  height: auto;
-  border-radius: 50%;
-  margin-bottom: 10px;
-  background-color: hsl(0 0% 20%);
-}
-
-.card .cardTitle{
-  font-family: Arial, sans-serif;
+.student p{
   margin: 0;
-}
-
-.card .cardText{
-  font-family: Arial, sans-serif;
-  color: hsl(0, 0%, 50%); 
 }
